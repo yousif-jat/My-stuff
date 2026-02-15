@@ -1,0 +1,7 @@
+{
+  "name": "Anti-Theft Security Cam",
+  "description": "An anti-theft application that, once activated, begins recording the selfie camera upon the next unlock attempt to capture unauthorized use.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
